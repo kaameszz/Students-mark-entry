@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Marks Entry</title>
+  <link rel="stylesheet" href="index.css" />
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h2>Student Marks Entry</h2>
+    <form id="task">
+      <div class="student-row">
+        <input type="text" id="text" placeholder="Student Name" required />
+        <input type="text" id="class" placeholder="Class" required />
+      </div>
+
+      <!-- Subject rows -->
+      <div class="subject-row">
+        <input type="text" id="sub1name" class="sub-name" placeholder="Sub 1" required />
+        <input type="number" id="sub1mark" class="sub-mark" placeholder="Mark" required />
+      </div>
+      <div class="subject-row">
+        <input type="text" id="sub2name" class="sub-name" placeholder="Sub 2" required />
+        <input type="number" id="sub2mark" class="sub-mark" placeholder="Mark" required />
+      </div>
+      <div class="subject-row">
+        <input type="text" id="sub3name" class="sub-name" placeholder="Sub 3" required />
+        <input type="number" id="sub3mark" class="sub-mark" placeholder="Mark" required />
+      </div>
+      <div class="subject-row">
+        <input type="text" id="sub4name" class="sub-name" placeholder="Sub 4" required />
+        <input type="number" id="sub4mark" class="sub-mark" placeholder="Mark" required />
+      </div>
+      <div class="subject-row">
+        <input type="text" id="sub5name" class="sub-name" placeholder="Sub 5" required />
+        <input type="number" id="sub5mark" class="sub-mark" placeholder="Mark" required />
+      </div>
+
+      <button type="submit" id="add">Add Entry</button>
+    </form>
+    <button id="exportExcel">📤 Export in Excel</button>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Class</th>
+          <th id="sub1Header">Sub1</th>
+          <th id="sub2Header">Sub2</th>
+          <th id="sub3Header">Sub3</th>
+          <th id="sub4Header">Sub4</th>
+          <th id="sub5Header">Sub5</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="data"></tbody>
+    </table>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>
